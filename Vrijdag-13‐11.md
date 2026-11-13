@@ -1,5 +1,6 @@
 Deze dag ging de Code & Design review over de stylesheet die de groepjes hebben gemaakt. 
 Ik heb 3 groepjes gereviewed en feedback in issues geschoten:
+
 https://github.com/toonicwesley/look-and-feel-styleguide/issues/2
 
 https://github.com/lyannebos/look-and-feel-styleguide/issues/13
